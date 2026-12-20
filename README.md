@@ -1,6 +1,6 @@
 ## Olá, eu sou a Janiele Rêgo 👋
 
-**Customer Success | Tecnologia para Negócios | Estratégia Comercial**
+**Customer Success | Desenvolvimento de Sistemas SaaS | Tecnologia para Negócios | Estratégia Comercial**
 
 Trabalho com tecnologia para gerar resultado de negócio e vendas. Na **Elevar Commerce**, gerencio uma carteira de cerca de 200 clientes e conduzo a **Escalada de 90 Dias**, consultoria para farmácias em que acompanho os empresários de perto na aplicação prática da tecnologia para elevar as vendas — com retenção de cerca de 8 em cada 10 clientes.
 
@@ -9,6 +9,7 @@ Também sou formada em **Análise e Desenvolvimento de Sistemas** e construo sis
 ### O que eu faço
 
 - Customer Success: onboarding, implantação, adoção, engajamento e retenção
+- Desenvolvimento de sistemas SaaS: da ideia ao produto, conectando tecnologia, atendimento e vendas
 - Consultoria comercial para farmácias em SaaS de e-commerce
 - Treinamento de equipes e controle de qualidade de suporte e implantação
 - Automação de processos e IA aplicada ao atendimento e às vendas
